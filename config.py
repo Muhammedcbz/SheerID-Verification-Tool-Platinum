@@ -24,7 +24,7 @@ AGE_MAX = 24
 COUNTRY = "US"
 
 # Anti-Detect Settings
-USE_PROXY = True
+USE_PROXY = False
 PROXY_URL = "http://jxbtrlti:42fcoicerjtv@23.26.71.145:5628"
 
 # Logging
